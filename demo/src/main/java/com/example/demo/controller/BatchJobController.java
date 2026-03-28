@@ -118,6 +118,7 @@ public class BatchJobController {
      */
     @GetMapping("/status")
     public ResponseEntity<String> getJobsStatus() {
+        System.out.println("hi sara");
         String status = "Available Batch Jobs:\n" +
                 "1. Payment Job    - /api/jobs/payment\n" +
                 "2. Report Job     - /api/jobs/report\n" +
@@ -126,6 +127,7 @@ public class BatchJobController {
                 "5. All Jobs       - /api/jobs/all\n" +
                 "6. Run by name    - /api/jobs/run/{jobName}\n";
         return ResponseEntity.ok(status);
+
     }
 }
 
